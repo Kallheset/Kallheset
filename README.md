@@ -2,7 +2,7 @@
 
 ## Desarrollador Backend Python | Django · FastAPI · APIs REST
 
-Desarrollador backend en Madrid. Construyo herramientas reales con Python, con foco en APIs, automatización, bases de datos y calidad de código.
+Desarrollador backend en Madrid. Construyo herramientas reales con Python, con foco en APIs, automatización, bases de datos, IA aplicada y calidad de código.
 
 ### 🚀 Proyecto principal
 
@@ -24,6 +24,8 @@ Desarrollador backend en Madrid. Construyo herramientas reales con Python, con f
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/-Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ### 📊 Estadísticas & actividad
 
